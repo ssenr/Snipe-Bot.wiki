@@ -3,14 +3,14 @@ Throughout the code I use four variables that are hidden from the viewer. The th
 To hide the hidden variables I used a file called _config.json_.
 
 Here is the structure of the config file: 
-> `{
+`{
 
->   "clientId": "<client id for bot>",
+  "clientId": "bot id",
 
->   "guildId": "<discord server id>",
+  "guildId": "discord server id",
 
->   "token": "<bot token>",
+  "token": "discord bot token",
 
->   "connectionString": "<Mongo Cluster connection id>"
+  "connectionString": "mongodb cluster id"
 
-> }`
+}`
