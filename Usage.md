@@ -1,4 +1,4 @@
-Initially, I made this bot exclusively for a [friend's](https://discord.gg/6GvBupJWGp) server, but I decided to upload it in GitHub in case someone else happens to stumble upon, and want to use the code.
+Initially, I made this bot exclusively for a friend's server, but I decided to upload it in GitHub in case someone else happens to stumble upon, and want to use the code.
 
 This section is for anyone who is happy with the current state of the bot and wants to use it in their server. _I won't be going over hosting or any other specific things, there are numerous youtube videos and articles going over such topics. This is SnipeBot specific._
 
@@ -50,4 +50,4 @@ _Note there are some cases where it may crash, I've tried to debug the code as b
 
 ***
 
-While I may not have been very detailed, I hope you understand how to use the bot. If there are any questions, feel free to message me on discord at [duran#1141] or join the [Sonder](https://discord.gg/6GvBupJWGp) discord and @ me there, I'll probably respond.
+While I may not have been very detailed, I hope you understand how to use the bot. If there are any questions, feel free to create an "issue" in the issue tab of this repo; I'll make sure to reply as soon as possible.
