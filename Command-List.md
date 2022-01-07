@@ -1,3 +1,5 @@
+#### ** Please note that there is no permission system yet, meaning that anyone can use these commands!**
+
 An updated list of commands can be found in the [commands](https://github.com/Soucouyant/Snipe-Bot/tree/Revamped/commands) folder. Please refer to either the code (if you can understand it) or the wiki (this specific page) if there are any new additions, I will try my best to update the wiki.
 
 Also you can refer to the commit history for a change list, as I'm pretty descriptive with my commit messages (I would like to think so at least.)
@@ -7,9 +9,6 @@ Currently, there are only 4 commands that can be deployed, they are:
 * ping
 * prune
 * snipe
-
-#### ** Please note that there is no permission system yet, meaning that anyone can use these commands!**
-
 
 ***
 ### Definitions
