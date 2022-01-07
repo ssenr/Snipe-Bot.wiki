@@ -1,4 +1,4 @@
-_# Note: Some commands are only available in the "beta" version, found in the "revamped branch"_
+_# Note: Whenever I reference a newer or beta version of the bot, I am talking about the code in the [revamped branch](https://github.com/Soucouyant/Snipe-Bot/tree/Revamped)_
 
 **The recommended version for server use is the one included in the "revamped" branch, however, some commands are in it's infancy phase and are still don't work 100% (Prone to many glitches and malfunctions).**
 
