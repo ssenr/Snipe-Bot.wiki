@@ -3,7 +3,10 @@ Throughout the code I use four variables that are hidden from the viewer. The th
 To hide the hidden variables I used a file called _config.json_.
 
 Here is the structure of the config file: 
+
 `{
+
+***
 
   "clientId": "bot id",
 
