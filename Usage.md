@@ -1,4 +1,4 @@
-Initially, I made this bot exclusively for a friend's server, but I decided to upload it in GitHub in case someone else happens to stumble upon, and want to use the code.
+Initially, I made this bot exclusively for a [friend's](https://discord.gg/byhajWnU) server, but I decided to upload it in GitHub in case someone else happens to stumble upon, and want to use the code.
 
 This section is for anyone who is happy with the current state of the bot and wants to use it in their server. _I won't be going over hosting or any other specific things, there are numerous youtube videos and articles going over such topics. This is SnipeBot specific._
 
